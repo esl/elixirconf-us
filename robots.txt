@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.elixirconf.com/sitemap.xml
+Sitemap: https://elixirconf.com/sitemap.xml
